@@ -111,7 +111,7 @@ The project is provided under the included LICENSE file.
 This code is under active development. Users should refer to the `walkthrough.ipynb` notebook for the most up-to-date examples and usage patterns.
 
 ## Author
-Lachlan Lancaster
+[Lachlan Lancaster](https://lachlanlancaster.com/)
 
 ## Contributing
 As this is an active research codebase, potential contributors should contact the author directly for collaboration opportunities.
